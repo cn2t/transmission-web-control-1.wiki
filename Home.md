@@ -1,1 +1,1 @@
-Welcome to the transmission-web-control-1 wiki!
+https://github.com/cn2t/transmission-web-control.Wiki.git
